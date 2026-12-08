@@ -66,17 +66,17 @@ const copy = {
     sampleDisclaimer: "Rasmlar namuna uchun. Aniq naqsh va mavjudlikni buyurtmada belgilang.",
     detailsTitle: "Gilam namunasi",
     details: [
-      { pattern: "Sharqona, mayda ornament", density: "Zich naqshli ko‘rinish", size: "Mijoz o‘lchamni o‘zi belgilaydi. 3 × 4 m — namuna.", price: "Narx naqsh va o‘lchamga bog‘liq." },
-      { pattern: "Sokin, klassik uyg‘unlik", density: "O‘rtacha zichlikdagi naqsh", size: "Mijoz o‘lchamni o‘zi belgilaydi. 3 × 4 m — namuna.", price: "Narx naqsh va o‘lchamga bog‘liq." },
-      { pattern: "Zamonaviy, sodda naqsh", density: "Yirikroq naqshli ko‘rinish", size: "Mijoz o‘lchamni o‘zi belgilaydi. 3 × 4 m — namuna.", price: "Narx naqsh va o‘lchamga bog‘liq." },
-      { pattern: "Yumshoq, sokin ornament", density: "Nozik naqshli ko‘rinish", size: "Mijoz o‘lchamni o‘zi belgilaydi. 3 × 4 m — namuna.", price: "Narx naqsh va o‘lchamga bog‘liq." },
+      { pattern: "Sharqona, mayda ornament", density: "Zich naqshli ko‘rinish", size: "Mijoz o‘lchamni o‘zi belgilaydi. 3 × 4 m — namuna.", price: "Narx gilam turi va tanlangan naqshga qarab aytiladi." },
+      { pattern: "Sokin, klassik uyg‘unlik", density: "O‘rtacha zichlikdagi naqsh", size: "Mijoz o‘lchamni o‘zi belgilaydi. 3 × 4 m — namuna.", price: "Narx gilam turi va tanlangan naqshga qarab aytiladi." },
+      { pattern: "Zamonaviy, sodda naqsh", density: "Yirikroq naqshli ko‘rinish", size: "Mijoz o‘lchamni o‘zi belgilaydi. 3 × 4 m — namuna.", price: "Narx gilam turi va tanlangan naqshga qarab aytiladi." },
+      { pattern: "Yumshoq, sokin ornament", density: "Nozik naqshli ko‘rinish", size: "Mijoz o‘lchamni o‘zi belgilaydi. 3 × 4 m — namuna.", price: "Narx gilam turi va tanlangan naqshga qarab aytiladi." },
     ],
     detailLabels: { pattern: "Naqsh turi", density: "Naqsh zichligi", size: "O‘lcham", price: "Narx" },
     detailsDisclaimer: "Bu tasviriy namuna. Aniq mahsulot xususiyatlari va mavjud o‘lchamlarni buyurtmadan oldin tasdiqlang.",
     closeDetails: "Yopish",
     aiEyebrow: "XONANGIZGA MOS TANLOV",
     aiTitle: <>Gilamni xonangizda <em>tasavvur qiling.</em></>,
-    aiText: "Xona suratini yuklang va xona turini tanlang. Hozir tavsiyalar tanlangan uslubga qarab beriladi; haqiqiy AI surat tahlili uchun server xizmati ulanishi kerak.",
+    aiText: "Xona suratini yuklang va xona turini tanlang. Tavsiya tanlangan xona va naqshga qarab beriladi; o‘lcham, rang/naqsh va o‘lchash usulini ham shu yerda belgilang. Suratni haqiqiy AI bilan tahlil qilish uchun alohida xizmat kerak.",
     upload: "Xona suratini yuklash",
     uploaded: "Surat tanlandi",
     roomLabel: "Xona turi",
@@ -86,7 +86,7 @@ const copy = {
     suggestionLabel: "Sizga mos tavsiya",
     suggestionText: "Tanlovingizga mos gilam namunasini ko‘rib chiqing.",
     orderTitle: <>Buyurtmani <em>rasmiylashtiring.</em></>,
-    orderIntro: "O‘lcham va naqshni kiriting. Narx tanlangan model va gilam o‘lchamiga qarab belgilanadi.",
+    orderIntro: "Tanlagan gilamingiz uchun ism va telefon raqamingizni qoldiring. Narx naqsh va gilam turiga qarab aytiladi.",
     nameLabel: "Ismingiz",
     phoneLabel: "Telefon raqamingiz",
     namePlaceholder: "Ism Familiya",
@@ -101,7 +101,7 @@ const copy = {
     area: "Maydoni",
     squareMeters: "m²",
     example: "Masalan, 3 × 4 m. O‘lchamni o‘zingiz kiriting.",
-    priceNote: "Yakuniy narx gilam turi va o‘lchamiga qarab aniqlanadi.",
+    priceNote: "Narx tanlangan gilam turi va naqshiga qarab aytiladi.",
     measuringLabel: "O‘lchash usuli",
     selfMeasure: "O‘zim o‘lchayman",
     staffMeasure: "Xodim kelib bepul o‘lchab ketsin",
@@ -170,17 +170,17 @@ const copy = {
     sampleDisclaimer: "Фото приведены как примеры. Укажите нужный узор и наличие в заявке.",
     detailsTitle: "Образец ковра",
     details: [
-      { pattern: "Восточный мелкий орнамент", density: "Визуально плотный узор", size: "Размер выбирает клиент. 3 × 4 м — пример.", price: "Цена зависит от узора и размера." },
-      { pattern: "Спокойная классическая композиция", density: "Средняя плотность узора", size: "Размер выбирает клиент. 3 × 4 м — пример.", price: "Цена зависит от узора и размера." },
-      { pattern: "Современный лаконичный узор", density: "Крупный рисунок", size: "Размер выбирает клиент. 3 × 4 м — пример.", price: "Цена зависит от узора и размера." },
-      { pattern: "Мягкий спокойный орнамент", density: "Тонкий рисунок", size: "Размер выбирает клиент. 3 × 4 м — пример.", price: "Цена зависит от узора и размера." },
+      { pattern: "Восточный мелкий орнамент", density: "Визуально плотный узор", size: "Размер выбирает клиент. 3 × 4 м — пример.", price: "Цена уточняется по виду ковра и выбранному узору." },
+      { pattern: "Спокойная классическая композиция", density: "Средняя плотность узора", size: "Размер выбирает клиент. 3 × 4 м — пример.", price: "Цена уточняется по виду ковра и выбранному узору." },
+      { pattern: "Современный лаконичный узор", density: "Крупный рисунок", size: "Размер выбирает клиент. 3 × 4 м — пример.", price: "Цена уточняется по виду ковра и выбранному узору." },
+      { pattern: "Мягкий спокойный орнамент", density: "Тонкий рисунок", size: "Размер выбирает клиент. 3 × 4 м — пример.", price: "Цена уточняется по виду ковра и выбранному узору." },
     ],
     detailLabels: { pattern: "Узор", density: "Плотность узора", size: "Размер", price: "Цена" },
     detailsDisclaimer: "Это пример для выбора стиля. Уточните точные характеристики и доступные размеры до заказа.",
     closeDetails: "Закрыть",
     aiEyebrow: "ПОДБОР ДЛЯ ВАШЕЙ КОМНАТЫ",
     aiTitle: <>Представьте ковёр <em>в вашем интерьере.</em></>,
-    aiText: "Загрузите фото комнаты и выберите её тип. Сейчас подсказки формируются по выбранному стилю; для настоящего анализа изображения ИИ нужно подключить серверный сервис.",
+    aiText: "Загрузите фото и выберите тип комнаты. Рекомендация зависит от комнаты и узора; здесь же укажите размер, цвет/узор и способ замера. Для анализа фото настоящим ИИ нужен отдельный сервис.",
     upload: "Загрузить фото комнаты",
     uploaded: "Фото выбрано",
     roomLabel: "Тип комнаты",
@@ -190,7 +190,7 @@ const copy = {
     suggestionLabel: "Подходящий вариант",
     suggestionText: "Посмотрите образец ковра, подходящий вашему выбору.",
     orderTitle: <>Оформите <em>заказ.</em></>,
-    orderIntro: "Укажите размер и узор. Цена зависит от выбранной модели и размера ковра.",
+    orderIntro: "Оставьте имя и телефон для выбранного ковра. Цена уточняется по виду ковра и выбранному узору.",
     nameLabel: "Ваше имя",
     phoneLabel: "Номер телефона",
     namePlaceholder: "Имя Фамилия",
@@ -205,7 +205,7 @@ const copy = {
     area: "Площадь",
     squareMeters: "м²",
     example: "Например, 3 × 4 м. Введите нужный размер.",
-    priceNote: "Итоговая цена определяется с учётом вида ковра и его размера.",
+    priceNote: "Цена уточняется по выбранному виду ковра и узору.",
     measuringLabel: "Замер помещения",
     selfMeasure: "Измерю самостоятельно",
     staffMeasure: "Пусть сотрудник приедет и бесплатно измерит",
@@ -274,17 +274,17 @@ const copy = {
     sampleDisclaimer: "Images are examples. Select the pattern and confirm availability in your order.",
     detailsTitle: "Rug sample",
     details: [
-      { pattern: "Fine eastern ornament", density: "Visually dense pattern", size: "Choose your own size. 3 × 4 m is an example.", price: "Price depends on pattern and size." },
-      { pattern: "Calm classic composition", density: "Medium pattern density", size: "Choose your own size. 3 × 4 m is an example.", price: "Price depends on pattern and size." },
-      { pattern: "Modern, simple pattern", density: "Larger-scale pattern", size: "Choose your own size. 3 × 4 m is an example.", price: "Price depends on pattern and size." },
-      { pattern: "Soft, calm ornament", density: "Fine pattern", size: "Choose your own size. 3 × 4 m is an example.", price: "Price depends on pattern and size." },
+      { pattern: "Fine eastern ornament", density: "Visually dense pattern", size: "Choose your own size. 3 × 4 m is an example.", price: "Price is quoted by rug type and selected pattern." },
+      { pattern: "Calm classic composition", density: "Medium pattern density", size: "Choose your own size. 3 × 4 m is an example.", price: "Price is quoted by rug type and selected pattern." },
+      { pattern: "Modern, simple pattern", density: "Larger-scale pattern", size: "Choose your own size. 3 × 4 m is an example.", price: "Price is quoted by rug type and selected pattern." },
+      { pattern: "Soft, calm ornament", density: "Fine pattern", size: "Choose your own size. 3 × 4 m is an example.", price: "Price is quoted by rug type and selected pattern." },
     ],
     detailLabels: { pattern: "Pattern", density: "Pattern density", size: "Size", price: "Price" },
     detailsDisclaimer: "This is a visual sample. Confirm exact product details and available sizes before ordering.",
     closeDetails: "Close",
     aiEyebrow: "A MATCH FOR YOUR ROOM",
     aiTitle: <>Picture a rug <em>in your room.</em></>,
-    aiText: "Upload a room photo and choose the room type. Suggestions are currently based on your selected style; real AI image analysis needs a connected server service.",
+    aiText: "Upload a room photo and choose its type. The suggestion follows your room and pattern choices; enter the size, preferred colour/pattern and measuring option here too. Real AI photo analysis needs a separate service.",
     upload: "Upload a room photo",
     uploaded: "Photo selected",
     roomLabel: "Room type",
@@ -294,7 +294,7 @@ const copy = {
     suggestionLabel: "A style suggestion",
     suggestionText: "Preview a rug sample that fits your selections.",
     orderTitle: <>Place your <em>order.</em></>,
-    orderIntro: "Enter a size and pattern. The price depends on the selected rug and dimensions.",
+    orderIntro: "Leave your name and phone number for the selected rug. The price is quoted by rug type and pattern.",
     nameLabel: "Your name",
     phoneLabel: "Phone number",
     namePlaceholder: "First and last name",
@@ -309,7 +309,7 @@ const copy = {
     area: "Area",
     squareMeters: "m²",
     example: "For example, 3 × 4 m. Enter your preferred size.",
-    priceNote: "The final price is confirmed based on the rug and its dimensions.",
+    priceNote: "Price is quoted by the selected rug type and pattern.",
     measuringLabel: "Room measuring",
     selfMeasure: "I’ll measure it myself",
     staffMeasure: "Ask a staff member to measure for free",
@@ -362,6 +362,7 @@ export default function App() {
   const [pattern, setPattern] = useState<Pattern>("classic");
   const [roomPhoto, setRoomPhoto] = useState("");
   const [selectedRug, setSelectedRug] = useState("1");
+  const [customPattern, setCustomPattern] = useState("");
   const [openRugId, setOpenRugId] = useState<number | null>(null);
   const [measuring, setMeasuring] = useState("self");
   const [length, setLength] = useState("");
@@ -413,12 +414,20 @@ export default function App() {
 
   function saveOrder(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    const hasLength = Number(length) > 0;
+    const hasWidth = Number(width) > 0;
+    if ((measuring === "self" || hasLength || hasWidth) && (!hasLength || !hasWidth)) {
+      const missingSize = document.getElementById(!Number(length) ? "rug-length" : "rug-width") as HTMLInputElement | null;
+      missingSize?.reportValidity();
+      document.getElementById("moslashtirish")?.scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
     const data = new FormData(event.currentTarget);
     const request = {
       name: data.get("name"),
       phone: data.get("phone"),
       rug: selectedRug,
-      pattern: data.get("pattern"),
+      pattern: customPattern,
       visualStyle: pattern,
       room,
       length,
@@ -573,6 +582,24 @@ export default function App() {
               <select id="room-pattern" value={pattern} onChange={(event) => setPattern(event.target.value as Pattern)}>
                 {(["classic", "modern", "soft"] as const).map((value) => <option key={value} value={value}>{t.patterns[value]}</option>)}
               </select>
+              <div className="form-field matcher__field">
+                <label className="field-label" htmlFor="pattern-details">{t.customPattern}</label>
+                <input id="pattern-details" type="text" placeholder={t.patternPlaceholder} value={customPattern} onChange={(event) => setCustomPattern(event.target.value)} />
+              </div>
+              <fieldset className="size-fieldset">
+                <legend>{t.sizeLabel}</legend>
+                <div className="form-grid form-grid--two">
+                  <div className="form-field"><label htmlFor="rug-length">{t.lengthLabel}, {t.meters}</label><input id="rug-length" type="number" min="0.5" max="20" step="0.1" placeholder="3" value={length} onChange={(event) => setLength(event.target.value)} required={measuring === "self" || Boolean(width)} /></div>
+                  <div className="form-field"><label htmlFor="rug-width">{t.widthLabel}, {t.meters}</label><input id="rug-width" type="number" min="0.5" max="20" step="0.1" placeholder="4" value={width} onChange={(event) => setWidth(event.target.value)} required={measuring === "self" || Boolean(length)} /></div>
+                </div>
+                <p className="size-example">{t.example}</p>
+                {area && <p className="area-readout">{t.area}: <strong>{area} {t.squareMeters}</strong></p>}
+              </fieldset>
+              <fieldset className="measure-fieldset">
+                <legend>{t.measuringLabel}</legend>
+                <label className="radio-row"><input type="radio" name="measuring" value="self" checked={measuring === "self"} onChange={() => setMeasuring("self")} /><span>{t.selfMeasure}</span></label>
+                <label className="radio-row"><input type="radio" name="measuring" value="staff" checked={measuring === "staff"} onChange={() => setMeasuring("staff")} /><span>{t.staffMeasure}</span></label>
+              </fieldset>
               <a className="button button--dark matcher__order" href="#order" onClick={() => setSelectedRug(String(matchedRug.id))}>{t.orderButton} <ArrowRight size={15} /></a>
             </div>
             <div className="matcher__result">
@@ -580,6 +607,7 @@ export default function App() {
               <div className="matcher__result-image"><img src={matchedRug.image} alt={matchedRug.alt} loading="lazy" /></div>
               <h3>{t.products[matchedRug.id - 1].title}</h3>
               <p>{t.suggestionText}</p>
+              <div className="price-note matcher__price-note"><span>i</span><p><strong>{t.products[matchedRug.id - 1].category} · {customPattern || t.patterns[pattern]}</strong><br />{t.priceNote}</p></div>
             </div>
           </div>
         </section>
@@ -607,18 +635,6 @@ export default function App() {
                   <div className="form-field"><label htmlFor="customer-phone">{t.phoneLabel}</label><input id="customer-phone" name="phone" type="tel" placeholder={t.phonePlaceholder} autoComplete="tel" required /></div>
                 </div>
                 <div className="form-field"><label htmlFor="rug-model">{t.modelLabel}</label><select id="rug-model" value={selectedRug} onChange={(event) => setSelectedRug(event.target.value)}>{rugs.map((rug) => <option key={rug.id} value={rug.id}>{t.products[rug.id - 1].title}</option>)}</select></div>
-                <div className="form-field"><label htmlFor="pattern-details">{t.customPattern}</label><input id="pattern-details" name="pattern" placeholder={t.patternPlaceholder} /></div>
-                <fieldset className="size-fieldset"><legend>{t.sizeLabel}</legend><div className="form-grid form-grid--two">
-                  <div className="form-field"><label htmlFor="rug-length">{t.lengthLabel}, {t.meters}</label><input id="rug-length" name="length" type="number" min="0.5" max="20" step="0.1" placeholder="3" value={length} onChange={(event) => setLength(event.target.value)} required={measuring === "self"} /></div>
-                  <div className="form-field"><label htmlFor="rug-width">{t.widthLabel}, {t.meters}</label><input id="rug-width" name="width" type="number" min="0.5" max="20" step="0.1" placeholder="4" value={width} onChange={(event) => setWidth(event.target.value)} required={measuring === "self"} /></div>
-                </div><p className="size-example">{t.example}</p>
-                {area && <p className="area-readout">{t.area}: <strong>{area} {t.squareMeters}</strong></p>}
-                </fieldset>
-                <div className="price-note"><span>i</span><p>{t.priceNote}</p></div>
-                <fieldset className="measure-fieldset"><legend>{t.measuringLabel}</legend>
-                  <label className="radio-row"><input type="radio" name="measuring" value="self" checked={measuring === "self"} onChange={() => setMeasuring("self")} /><span>{t.selfMeasure}</span></label>
-                  <label className="radio-row"><input type="radio" name="measuring" value="staff" checked={measuring === "staff"} onChange={() => setMeasuring("staff")} /><span>{t.staffMeasure}</span></label>
-                </fieldset>
                 <div className="delivery-note"><Truck size={17} /><span><strong>{t.deliveryFree}</strong><small>{t.deliveryText}</small></span></div>
                 <div className="form-field"><label htmlFor="order-note">{t.extraNote}</label><textarea id="order-note" name="note" placeholder={t.notePlaceholder} rows={2} /></div>
                 <button className="button button--dark order-submit" type="submit">{t.submitOrder} <ArrowRight size={16} /></button>
