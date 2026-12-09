@@ -1156,8 +1156,15 @@ img { display: block; max-width: 100%; }
 .rug-modal-dismiss { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: transparent; cursor: default; }
 .rug-modal { position: relative; z-index: 1; width: min(880px, 100%); max-height: min(690px, calc(100vh - 44px)); display: grid; grid-template-columns: .94fr 1fr; overflow: auto; background: var(--paper); box-shadow: 0 25px 80px rgba(0,0,0,.32); }
 .rug-modal__close { position: absolute; z-index: 2; top: 12px; right: 12px; width: 36px; height: 36px; display: grid; place-items: center; border: 1px solid rgba(48,37,32,.15); color: #272220; background: rgba(251,249,245,.94); cursor: pointer; }
-.rug-modal__image { min-height: 440px; background: #ded6ce; }
+.rug-modal__image { min-height: 440px; display: grid; grid-template-rows: minmax(0, 1fr) 96px; background: #ded6ce; }
 .rug-modal__image img { width: 100%; height: 100%; object-fit: cover; }
+.rug-modal__main-image { min-height: 0; overflow: hidden; }
+.rug-modal__gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 7px; padding: 8px; background: var(--paper-dark); }
+.rug-modal__thumbnail { position: relative; min-width: 0; height: 80px; overflow: hidden; padding: 0; border: 2px solid transparent; color: #fff; background: #d9d0c6; text-align: left; cursor: pointer; }
+.rug-modal__thumbnail--active { border-color: var(--wine); }
+.rug-modal__thumbnail img { transition: transform .3s; }
+.rug-modal__thumbnail:hover img { transform: scale(1.08); }
+.rug-modal__thumbnail span { position: absolute; right: 0; bottom: 0; left: 0; overflow: hidden; padding: 12px 5px 4px; background: linear-gradient(transparent, rgba(35,23,21,.78)); font-size: 7px; line-height: 1.2; text-overflow: ellipsis; white-space: nowrap; }
 .rug-modal__content { align-self: center; padding: 38px clamp(22px, 4vw, 48px); }
 .rug-modal__content h2 { margin: 16px 0 5px; color: var(--ink); font-family: var(--serif); font-size: clamp(34px, 4vw, 47px); font-weight: 500; line-height: 1; }
 .rug-modal__intro { margin: 0; color: var(--ink-soft); font-size: 10px; }
@@ -1256,7 +1263,9 @@ img { display: block; max-width: 100%; }
   .rug-card__note { font-size: 8px; line-height: 1.4; }
   .rug-modal-backdrop { padding: 12px; }
   .rug-modal { width: min(470px, 100%); max-height: calc(100vh - 24px); grid-template-columns: 1fr; }
-  .rug-modal__image { min-height: 0; height: 220px; }
+  .rug-modal__image { min-height: 0; height: 278px; grid-template-rows: minmax(0, 1fr) 68px; }
+  .rug-modal__gallery { gap: 5px; padding: 6px; }
+  .rug-modal__thumbnail { height: 56px; }
   .rug-modal__content { padding: 23px 19px; }
   .rug-modal__content h2 { font-size: 35px; }
   .rug-modal__facts { margin-top: 15px; }

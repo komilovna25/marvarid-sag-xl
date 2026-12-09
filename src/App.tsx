@@ -65,6 +65,7 @@ const copy = {
     askPrice: "Naqsh tafsilotlarini ko‘rish",
     sampleDisclaimer: "Rasmlar namuna uchun. Aniq naqsh va mavjudlikni buyurtmada belgilang.",
     detailsTitle: "Gilam namunasi",
+    galleryLabel: "Kolleksiyadagi gilamlar",
     details: [
       { pattern: "Sharqona, mayda ornament", density: "Zich naqshli ko‘rinish", size: "Mijoz o‘lchamni o‘zi belgilaydi. 3 × 4 m — namuna.", price: "Narx gilam turi va tanlangan naqshga qarab aytiladi." },
       { pattern: "Sokin, klassik uyg‘unlik", density: "O‘rtacha zichlikdagi naqsh", size: "Mijoz o‘lchamni o‘zi belgilaydi. 3 × 4 m — namuna.", price: "Narx gilam turi va tanlangan naqshga qarab aytiladi." },
@@ -169,6 +170,7 @@ const copy = {
     askPrice: "Характеристики узора",
     sampleDisclaimer: "Фото приведены как примеры. Укажите нужный узор и наличие в заявке.",
     detailsTitle: "Образец ковра",
+    galleryLabel: "Ковры из коллекции",
     details: [
       { pattern: "Восточный мелкий орнамент", density: "Визуально плотный узор", size: "Размер выбирает клиент. 3 × 4 м — пример.", price: "Цена уточняется по виду ковра и выбранному узору." },
       { pattern: "Спокойная классическая композиция", density: "Средняя плотность узора", size: "Размер выбирает клиент. 3 × 4 м — пример.", price: "Цена уточняется по виду ковра и выбранному узору." },
@@ -273,6 +275,7 @@ const copy = {
     askPrice: "View pattern details",
     sampleDisclaimer: "Images are examples. Select the pattern and confirm availability in your order.",
     detailsTitle: "Rug sample",
+    galleryLabel: "More rugs in the collection",
     details: [
       { pattern: "Fine eastern ornament", density: "Visually dense pattern", size: "Choose your own size. 3 × 4 m is an example.", price: "Price is quoted by rug type and selected pattern." },
       { pattern: "Calm classic composition", density: "Medium pattern density", size: "Choose your own size. 3 × 4 m is an example.", price: "Price is quoted by rug type and selected pattern." },
@@ -674,7 +677,24 @@ export default function App() {
           <button className="rug-modal-dismiss" type="button" aria-label={t.closeDetails} onClick={() => setOpenRugId(null)} />
           <section className="rug-modal" role="dialog" aria-modal="true" aria-labelledby="rug-modal-title">
             <button className="rug-modal__close" type="button" aria-label={t.closeDetails} onClick={() => setOpenRugId(null)}><X size={19} /></button>
-            <div className="rug-modal__image"><img src={detailRug.image} alt={detailRug.alt} /></div>
+            <div className="rug-modal__image">
+              <div className="rug-modal__main-image"><img src={detailRug.image} alt={detailRug.alt} /></div>
+              <div className="rug-modal__gallery" aria-label={t.galleryLabel}>
+                {rugs.map((rug) => (
+                  <button
+                    className={rug.id === detailRug.id ? "rug-modal__thumbnail rug-modal__thumbnail--active" : "rug-modal__thumbnail"}
+                    key={rug.id}
+                    type="button"
+                    aria-label={t.products[rug.id - 1].title}
+                    aria-pressed={rug.id === detailRug.id}
+                    onClick={() => setOpenRugId(rug.id)}
+                  >
+                    <img src={rug.image} alt="" loading="lazy" />
+                    <span>{t.products[rug.id - 1].title}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
             <div className="rug-modal__content">
               <div className="eyebrow"><span /> {t.detailsTitle}</div>
               <h2 id="rug-modal-title">{t.products[detailRug.id - 1].title}</h2>
